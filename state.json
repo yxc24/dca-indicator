@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23T01:14:26.745997+00:00",
+  "last_run": "2026-12-23T20:34:22.436685+00:00",
   "targets": {
     "VOO": {
       "last_daily": {
@@ -59,19 +59,19 @@
   },
   "cached_indicators": {
     "VOO": {
-      "rsi_14": 52.35561988318617,
+      "rsi_14": 53.15086808122029,
       "ma50_deviation": -0.01675228242607514,
-      "mtd_drawdown": -0.012921599626322692,
-      "from_52w_high": -0.06648845525073797,
-      "_candle_cached_at": "2026-12-21T22:29:59.394971+00:00",
+      "mtd_drawdown": NaN,
+      "from_52w_high": NaN,
+      "_candle_cached_at": "2026-12-23T20:34:22.255707+00:00",
       "ma50_deviation_error": "invalid MA value"
     },
     "QQQ": {
-      "rsi_14": 56.166800287744095,
+      "rsi_14": 56.19158786529682,
       "ma50_deviation": -0.0003435551345399841,
-      "mtd_drawdown": 0.0,
-      "from_52w_high": -0.11137032033256584,
-      "_candle_cached_at": "2026-12-21T22:29:59.513680+00:00",
+      "mtd_drawdown": NaN,
+      "from_52w_high": NaN,
+      "_candle_cached_at": "2026-12-23T20:34:22.434935+00:00",
       "ma50_deviation_error": "invalid MA value"
     }
   },
